@@ -1,0 +1,331 @@
+/* Variáveis de Cor - Facilita a manutenção */
+:root {
+    --bg-color: #0f172a;       /* Azul marinho bem escuro */
+    --card-bg: #1e293b;        /* Azul um pouco mais claro para destaques */
+    --text-color: #f8fafc;      /* Branco quase puro */
+    --accent-color: #38bdf8;    /* Azul ciano para links e botões */
+    --secondary-text: #94a3b8;  /* Cinza para textos menos importantes */
+}
+
+/* Reset Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding não aumente o tamanho do elemento */
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth; /* Deixa o deslize do menu suave */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Estilização das Seções */
+section {
+    padding: 100px 10% 60px; /* Respiro nas laterais e no topo */
+    min-height: 80vh;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--accent-color);
+    text-align: center;
+}
+
+/* Header / Nav */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(15, 23, 42, 0.9); /* Transparência leve */
+    backdrop-filter: blur(10px); /* Efeito de vidro embaçado */
+    padding: 1rem 10%;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero Section (Home) */
+#home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.highlight {
+    color: var(--accent-color);
+}
+
+#home h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+#home p {
+    font-size: 1.2rem;
+    color: var(--secondary-text);
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    padding: 12px 24px;
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Container do Grid */
+.projeto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Card Individual */
+.projeto-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(56, 189, 248, 0.1); /* Borda sutil azul */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.projeto-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+}
+
+.projeto-card h3 {
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+.projeto-card p {
+    color: var(--secondary-text);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Tags de Tecnologias */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tags span {
+    background-color: rgba(56, 189, 248, 0.1);
+    color: var(--accent-color);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Link do Projeto */
+.projeto-link {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-bottom: 2px solid var(--accent-color);
+    transition: 0.3s;
+}
+
+.projeto-link:hover {
+    letter-spacing: 1px;
+}
+
+/* Layout do container Sobre */
+.sobre-container {
+    display: flex;
+    gap: 4rem;
+    align-items: flex-start;
+    flex-wrap: wrap; /* Faz quebrar a linha no celular */
+}
+
+.sobre-texto {
+    flex: 1; /* Ocupa o espaço disponível */
+    min-width: 300px;
+}
+
+.sobre-texto h2 {
+    text-align: left; /* Alinhando o título à esquerda nesta seção */
+}
+
+.sobre-texto p {
+    margin-bottom: 1.5rem;
+    color: var(--secondary-text);
+}
+
+.sobre-skills {
+    flex: 1;
+    min-width: 300px;
+}
+
+.sobre-skills h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    color: var(--text-color);
+}
+
+/* Grid de Habilidades */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.skill-item {
+    background-color: var(--card-bg);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color); /* Detalhe lateral */
+    font-weight: 500;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.skill-item:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    transform: scale(1.05);
+}
+
+.highlight {
+    color: var(--accent-color);
+    border-right: 3px solid var(--accent-color); /* O cursor */
+    padding-right: 5px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: var(--accent-color); }
+}
+
+/* Layout Contato */
+.contato-container {
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.contato-form {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+}
+
+.form-group input, 
+.form-group textarea {
+    padding: 12px;
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    color: var(--text-color);
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: var(--accent-color);
+}
+
+/* Info e Sociais */
+.contato-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.sociais {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-link {
+    text-decoration: none;
+    color: var(--secondary-text);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    color: var(--accent-color);
+    padding-left: 10px;
+}
+
+/* Footer */
+footer {
+    padding: 40px 10%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    background-color: #0a1120;
+}
+
+.footer-content span {
+    color: #ef4444; /* Cor do coração */
+}
